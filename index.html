@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player : music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lugrasimo&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-options" style="opacity: 0.93;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-options">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>  
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option nav-options">
+                        <i class="fa-solid fa-book"></i>
+                        <a href="#">Your Library</a>
+                    </div>
+                    <div class="icon-option">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="lib-boxes">
+                    <div class="box">
+                        <p class="box-p1">Create your first playlist</p>
+                        <p class="box-p2">It's easy, we'll help you</p>
+                        <button class="badge">Create Playlist</button>
+                    </div>
+                    <div class="box" id="box-2">
+                        <p class="box-p1">Let's find some podcasts to follow</p>
+                        <p class="box-p2">We'll keep you updated on new episodes</p>
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <i class="fa-solid fa-angle-left"></i>
+                    <i class="fa-solid fa-angle-right hide"></i>
+                </div>
+                <div class="sticky-nav-options">
+                    <button class="badge hide">Explore premium</button>
+                    <button class="badge dark-badge" style="margin-right: 0.5rem;"><i class="fa-solid fa-circle-down"></i>Install App</button>
+                    <i class="fa-regular fa-user"></i>
+                </div>
+            </div>
+
+            
+            <h2 class="card-heading">Recently Played</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img class="card-image" src="images/Top50Img.png" alt="Top 50 Global">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily updates of the most played tracks...</p>
+                </div>                
+            </div> 
+
+            <h2 class="card-heading">Trending now near you</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="images/HanumanChalisa.png" alt="Hanuman Chalisa" class="card-image">
+                    <p class="card-title">Hanuman Chalisa</p>
+                    <p class="card-info">Hariharan</p>
+                </div>
+                <div class="card">
+                    <img src="images/Saiyaara.png" alt="Saiyaara" class="card-image">
+                    <p class="card-title">Saiyaara</p>
+                    <p class="card-info">Tanishk Bagchi, Faheem Abdullah</p>
+                </div>
+                <div class="card">
+                    <img src="images/NarsimhaNamah.png" alt="Roar Of Narsimha" class="card-image">
+                    <p class="card-title">Roar Of Narsimha</p>
+                    <p class="card-info">Sam C.S.,Sanjith Hegde</p>
+                </div>
+                <div class="card">
+                    <img src="images/TereBina.png" alt="Tere bina" class="card-image">
+                    <p class="card-title">Tere bina</p>
+                    <p class="card-info">A.R.Rahman, Chinamyi</p>
+                </div>
+                <div class="card">
+                    <img src="images/AavanJaavan.png" alt="Aavan Jaavan" class="card-image">
+                    <p class="card-title">Aavan Jaavan</p>
+                    <p class="card-info">Arijit Singh, Nikhita Ghandi</p>
+                </div>
+            </div>
+
+            <h2 class="card-heading">Recents</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="images/AajSeTeri.png" alt="Aaj Se Teri" class="card-image">
+                    <p class="card-title">Aaj Se Teri</p>
+                    <p class="card-info">Amit Trivedi, Arijit Singh</p>
+                </div>
+                <div class="card">
+                    <img src="images/itnaNaMujhse.png" alt="Itna Na Mujhse Tu Pyar Badha" class="card-image">
+                    <p class="card-title">Itna Na Mujhse Tu Pyar Badha</p>
+                    <p class="card-info">Talat Mahmood, Lata Mangeshkar</p>
+                </div>
+                <div class="card">
+                    <img src="images/YeTuneKyaKiya.png" alt="Ye Tune Kya Kiya" class="card-image">
+                    <p class="card-title">Ye Tune Kya Kiya</p>
+                    <p class="card-info">Pritam</p>
+                </div>
+                <div class="card">
+                    <img src="images/ManvaLage.png" alt="Manwa Lage" class="card-image">
+                    <p class="card-title">Manwa Laage</p>
+                    <p class="card-info">Shreya Ghoshal,Arijit Singh</p>
+                </div>
+                <div class="card">
+                    <img src="images/AshiqTera.png" alt="Aashiq Tera" class="card-image">
+                    <p class="card-title">Aashiq Tera</p>
+                    <p class="card-info">Sohail Sen,Mudassar Aziz</p>
+                </div>
+                
+            </div>
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+        
+
+
+
+        <div class="music-player">
+            <div class="album hide">
+                <img class="album-image  hide" src="images/HanumanChalisa.png" alt="Hanuman Chalisa">
+                <div class="album-info hide">
+                    <p class="album-title hide">Hanuman Chalisa</p>
+                    <p class="album-info hide">Hariharan</p>
+                </div>
+               <div class="album-icons hide">
+                    <i class="fa-regular fa-heart hide"></i>
+                    <i class="fa-solid fa-image hide"></i>
+               </div>
+            </div>
+            <div class="player ">
+                <div class="player-control">
+                    <i class="fa-solid fa-shuffle"></i>
+                    <i class="fa-solid fa-backward-step"></i>
+                    <i class="fa-solid fa-circle-play " id="mid-player-icon"></i>
+                    <i class="fa-solid fa-forward-step"></i>
+                    <i class="fa-solid fa-rotate-right"></i>
+                </div>
+                <div class="playback-bar">
+                    <span class="curr-time">00:00</span>
+                    <input type="range" min="0" max="100" class="progress-bar">
+                    <spna class="tot-time">3:33</spna>
+                </div>
+            </div>
+            <div class="controller hide ">
+                <i class="fa-regular fa-circle-play hide"></i>
+                <i class="fa-solid fa-circle-plus hide"></i>
+                <i class="fa-solid fa-star hide"></i>
+                <i class="fa-solid fa-microphone hide"></i>
+                <i class="fa-solid fa-volume-high hide"></i>
+                <input type="range" class="hide">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+<!-- 
+    <h2>Recently added</h2>
+    <div class="card">
+        <img src="" alt="">
+        <p class="card-title"></p>
+        <p class="card-info"></p>
+    </div>
+ -->
